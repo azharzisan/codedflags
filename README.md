@@ -4,8 +4,6 @@ Simple country data for JavaScript and TypeScript applications.
 
 Find a country by its two-letter code, access its basic details, or create a country list for a dropdown. CodedFlags is designed for React and other JavaScript projects and uses bundled data, so lookups don't require an API request.
 
-> **Project status:** This README describes the planned MVP API. Confirm the package name and verify the examples against the implementation before publishing. The installation command below assumes the package is published as `codedflags`.
-
 ## Installation
 
 ```bash
