@@ -1,0 +1,52 @@
+CodedFlags — Country Data Sources and Licences
+
+CodedFlags source code is licensed under the MIT Licence. Third-party country data has separate licences and notices, described below. An MIT licence for CodedFlags code does not replace these third-party terms.
+
+1. world-countries
+
+The CodedFlags data generation script uses language information from world-countries and checks country codes, calling codes and currencies against it. CodedFlags transforms the source data into its own country record format.
+
+Source: https://github.com/mledoze/countries
+Package: https://www.npmjs.com/package/world-countries
+Database licence: Open Database License (ODbL) 1.0
+Licence text: https://opendatacommons.org/licenses/odbl/1-0/
+
+Contains information from world-countries, made available under the Open Database License (ODbL) 1.0. The source database was modified as described above. Keep the upstream notices and observe the ODbL terms when using or redistributing the database or adaptations.
+
+2. iso-codes
+
+The starter dataset supplied for CodedFlags used iso-codes for country names and country codes.
+
+Source: https://salsa.debian.org/iso-codes-team/iso-codes
+Licence: GNU Lesser General Public License, version 2.1 or later (LGPL-2.1-or-later)
+Licence text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+Copyright: 2001–2008 Alastair McKinstry; 2004–2016 Christian Perrier; 2005–2025 Dr. Tobias Quathamer.
+
+3. Annexare Countries
+
+The starter dataset supplied for CodedFlags used Annexare Countries for calling codes, currencies and languages. The generator subsequently replaces language values using world-countries when available and retains the starter calling code and currency values.
+
+Source: https://github.com/annexare/Countries
+Licence: MIT
+
+The MIT License (MIT)
+
+Copyright (c) 2014 Annexare Studio
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

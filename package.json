@@ -25,7 +25,8 @@
   },
   "files": [
     "dist",
-    "notices"
+    "notices",
+    "DATA-SOURCES.txt"
   ],
   "scripts": {
     "generate": "node scripts/generate-data.ts --write",
