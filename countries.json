@@ -1,0 +1,2607 @@
+[
+  {
+    "name": "Afghanistan",
+    "code": "AF",
+    "code3": "AFG",
+    "callingCode": "+93",
+    "currency": "AFN",
+    "languages": [
+      "Pashto",
+      "Persian",
+      "Uzbek",
+      "Turkmen"
+    ]
+  },
+  {
+    "name": "Albania",
+    "code": "AL",
+    "code3": "ALB",
+    "callingCode": "+355",
+    "currency": "ALL",
+    "languages": [
+      "Albanian"
+    ]
+  },
+  {
+    "name": "Algeria",
+    "code": "DZ",
+    "code3": "DZA",
+    "callingCode": "+213",
+    "currency": "DZD",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "American Samoa",
+    "code": "AS",
+    "code3": "ASM",
+    "callingCode": "+1684",
+    "currency": "USD",
+    "languages": [
+      "English",
+      "Samoan"
+    ]
+  },
+  {
+    "name": "Andorra",
+    "code": "AD",
+    "code3": "AND",
+    "callingCode": "+376",
+    "currency": "EUR",
+    "languages": [
+      "Catalan"
+    ]
+  },
+  {
+    "name": "Angola",
+    "code": "AO",
+    "code3": "AGO",
+    "callingCode": "+244",
+    "currency": "AOA",
+    "languages": [
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Anguilla",
+    "code": "AI",
+    "code3": "AIA",
+    "callingCode": "+1264",
+    "currency": "XCD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Antarctica",
+    "code": "AQ",
+    "code3": "ATA",
+    "callingCode": "+672",
+    "currency": null,
+    "languages": null
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "code": "AG",
+    "code3": "ATG",
+    "callingCode": "+1268",
+    "currency": "XCD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Argentina",
+    "code": "AR",
+    "code3": "ARG",
+    "callingCode": "+54",
+    "currency": "ARS",
+    "languages": [
+      "Spanish",
+      "Guarani"
+    ]
+  },
+  {
+    "name": "Armenia",
+    "code": "AM",
+    "code3": "ARM",
+    "callingCode": "+374",
+    "currency": "AMD",
+    "languages": [
+      "Armenian",
+      "Russian"
+    ]
+  },
+  {
+    "name": "Aruba",
+    "code": "AW",
+    "code3": "ABW",
+    "callingCode": "+297",
+    "currency": "AWG",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Australia",
+    "code": "AU",
+    "code3": "AUS",
+    "callingCode": "+61",
+    "currency": "AUD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Austria",
+    "code": "AT",
+    "code3": "AUT",
+    "callingCode": "+43",
+    "currency": "EUR",
+    "languages": [
+      "German"
+    ]
+  },
+  {
+    "name": "Azerbaijan",
+    "code": "AZ",
+    "code3": "AZE",
+    "callingCode": "+994",
+    "currency": "AZN",
+    "languages": [
+      "Azerbaijani"
+    ]
+  },
+  {
+    "name": "Bahamas",
+    "code": "BS",
+    "code3": "BHS",
+    "callingCode": "+1242",
+    "currency": "BSD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Bahrain",
+    "code": "BH",
+    "code3": "BHR",
+    "callingCode": "+973",
+    "currency": "BHD",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Bangladesh",
+    "code": "BD",
+    "code3": "BGD",
+    "callingCode": "+880",
+    "currency": "BDT",
+    "languages": [
+      "Bengali"
+    ]
+  },
+  {
+    "name": "Barbados",
+    "code": "BB",
+    "code3": "BRB",
+    "callingCode": "+1246",
+    "currency": "BBD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Belarus",
+    "code": "BY",
+    "code3": "BLR",
+    "callingCode": "+375",
+    "currency": "BYN",
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ]
+  },
+  {
+    "name": "Belgium",
+    "code": "BE",
+    "code3": "BEL",
+    "callingCode": "+32",
+    "currency": "EUR",
+    "languages": [
+      "Dutch",
+      "French",
+      "German"
+    ]
+  },
+  {
+    "name": "Belize",
+    "code": "BZ",
+    "code3": "BLZ",
+    "callingCode": "+501",
+    "currency": "BZD",
+    "languages": [
+      "English",
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Benin",
+    "code": "BJ",
+    "code3": "BEN",
+    "callingCode": "+229",
+    "currency": "XOF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Bermuda",
+    "code": "BM",
+    "code3": "BMU",
+    "callingCode": "+1441",
+    "currency": "BMD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Bhutan",
+    "code": "BT",
+    "code3": "BTN",
+    "callingCode": "+975",
+    "currency": "BTN",
+    "languages": [
+      "Dzongkha"
+    ]
+  },
+  {
+    "name": "Bolivia",
+    "code": "BO",
+    "code3": "BOL",
+    "callingCode": "+591",
+    "currency": "BOB",
+    "languages": [
+      "Spanish",
+      "Aymara",
+      "Quechua"
+    ]
+  },
+  {
+    "name": "Bonaire, Sint Eustatius and Saba",
+    "code": "BQ",
+    "code3": "BES",
+    "callingCode": "+5997",
+    "currency": "USD",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "code": "BA",
+    "code3": "BIH",
+    "callingCode": "+387",
+    "currency": "BAM",
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ]
+  },
+  {
+    "name": "Botswana",
+    "code": "BW",
+    "code3": "BWA",
+    "callingCode": "+267",
+    "currency": "BWP",
+    "languages": [
+      "English",
+      "Tswana"
+    ]
+  },
+  {
+    "name": "Bouvet Island",
+    "code": "BV",
+    "code3": "BVT",
+    "callingCode": "+47",
+    "currency": "NOK",
+    "languages": [
+      "Norwegian",
+      "Norwegian Bokmål",
+      "Norwegian Nynorsk"
+    ]
+  },
+  {
+    "name": "Brazil",
+    "code": "BR",
+    "code3": "BRA",
+    "callingCode": "+55",
+    "currency": "BRL",
+    "languages": [
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "British Indian Ocean Territory",
+    "code": "IO",
+    "code3": "IOT",
+    "callingCode": "+246",
+    "currency": "USD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Brunei Darussalam",
+    "code": "BN",
+    "code3": "BRN",
+    "callingCode": "+673",
+    "currency": "BND",
+    "languages": [
+      "Malay"
+    ]
+  },
+  {
+    "name": "Bulgaria",
+    "code": "BG",
+    "code3": "BGR",
+    "callingCode": "+359",
+    "currency": "EUR",
+    "languages": [
+      "Bulgarian"
+    ]
+  },
+  {
+    "name": "Burkina Faso",
+    "code": "BF",
+    "code3": "BFA",
+    "callingCode": "+226",
+    "currency": "XOF",
+    "languages": [
+      "French",
+      "Peul"
+    ]
+  },
+  {
+    "name": "Burundi",
+    "code": "BI",
+    "code3": "BDI",
+    "callingCode": "+257",
+    "currency": "BIF",
+    "languages": [
+      "French",
+      "Kirundi"
+    ]
+  },
+  {
+    "name": "Cabo Verde",
+    "code": "CV",
+    "code3": "CPV",
+    "callingCode": "+238",
+    "currency": "CVE",
+    "languages": [
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Cambodia",
+    "code": "KH",
+    "code3": "KHM",
+    "callingCode": "+855",
+    "currency": "KHR",
+    "languages": [
+      "Cambodian"
+    ]
+  },
+  {
+    "name": "Cameroon",
+    "code": "CM",
+    "code3": "CMR",
+    "callingCode": "+237",
+    "currency": "XAF",
+    "languages": [
+      "English",
+      "French"
+    ]
+  },
+  {
+    "name": "Canada",
+    "code": "CA",
+    "code3": "CAN",
+    "callingCode": "+1",
+    "currency": "CAD",
+    "languages": [
+      "English",
+      "French"
+    ]
+  },
+  {
+    "name": "Cayman Islands",
+    "code": "KY",
+    "code3": "CYM",
+    "callingCode": "+1345",
+    "currency": "KYD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Central African Republic",
+    "code": "CF",
+    "code3": "CAF",
+    "callingCode": "+236",
+    "currency": "XAF",
+    "languages": [
+      "French",
+      "Sango"
+    ]
+  },
+  {
+    "name": "Chad",
+    "code": "TD",
+    "code3": "TCD",
+    "callingCode": "+235",
+    "currency": "XAF",
+    "languages": [
+      "French",
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Chile",
+    "code": "CL",
+    "code3": "CHL",
+    "callingCode": "+56",
+    "currency": "CLP",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "China",
+    "code": "CN",
+    "code3": "CHN",
+    "callingCode": "+86",
+    "currency": "CNY",
+    "languages": [
+      "Chinese"
+    ]
+  },
+  {
+    "name": "Christmas Island",
+    "code": "CX",
+    "code3": "CXR",
+    "callingCode": "+61",
+    "currency": "AUD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Cocos (Keeling) Islands",
+    "code": "CC",
+    "code3": "CCK",
+    "callingCode": "+61",
+    "currency": "AUD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Colombia",
+    "code": "CO",
+    "code3": "COL",
+    "callingCode": "+57",
+    "currency": "COP",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Comoros",
+    "code": "KM",
+    "code3": "COM",
+    "callingCode": "+269",
+    "currency": "KMF",
+    "languages": [
+      "Arabic",
+      "French"
+    ]
+  },
+  {
+    "name": "Congo",
+    "code": "CG",
+    "code3": "COG",
+    "callingCode": "+242",
+    "currency": "XAF",
+    "languages": [
+      "French",
+      "Lingala"
+    ]
+  },
+  {
+    "name": "Congo, The Democratic Republic of the",
+    "code": "CD",
+    "code3": "COD",
+    "callingCode": "+243",
+    "currency": "CDF",
+    "languages": [
+      "French",
+      "Lingala",
+      "Kongo",
+      "Swahili",
+      "Luba-Katanga"
+    ]
+  },
+  {
+    "name": "Cook Islands",
+    "code": "CK",
+    "code3": "COK",
+    "callingCode": "+682",
+    "currency": "NZD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Costa Rica",
+    "code": "CR",
+    "code3": "CRI",
+    "callingCode": "+506",
+    "currency": "CRC",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Croatia",
+    "code": "HR",
+    "code3": "HRV",
+    "callingCode": "+385",
+    "currency": "EUR",
+    "languages": [
+      "Croatian"
+    ]
+  },
+  {
+    "name": "Cuba",
+    "code": "CU",
+    "code3": "CUB",
+    "callingCode": "+53",
+    "currency": "CUP",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Curaçao",
+    "code": "CW",
+    "code3": "CUW",
+    "callingCode": "+5999",
+    "currency": "XCG",
+    "languages": [
+      "Dutch",
+      "English"
+    ]
+  },
+  {
+    "name": "Cyprus",
+    "code": "CY",
+    "code3": "CYP",
+    "callingCode": "+357",
+    "currency": "EUR",
+    "languages": [
+      "Greek",
+      "Turkish",
+      "Armenian"
+    ]
+  },
+  {
+    "name": "Czechia",
+    "code": "CZ",
+    "code3": "CZE",
+    "callingCode": "+420",
+    "currency": "CZK",
+    "languages": [
+      "Czech"
+    ]
+  },
+  {
+    "name": "Côte d'Ivoire",
+    "code": "CI",
+    "code3": "CIV",
+    "callingCode": "+225",
+    "currency": "XOF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Denmark",
+    "code": "DK",
+    "code3": "DNK",
+    "callingCode": "+45",
+    "currency": "DKK",
+    "languages": [
+      "Danish"
+    ]
+  },
+  {
+    "name": "Djibouti",
+    "code": "DJ",
+    "code3": "DJI",
+    "callingCode": "+253",
+    "currency": "DJF",
+    "languages": [
+      "French",
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Dominica",
+    "code": "DM",
+    "code3": "DMA",
+    "callingCode": "+1767",
+    "currency": "XCD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Dominican Republic",
+    "code": "DO",
+    "code3": "DOM",
+    "callingCode": "+1809",
+    "currency": "DOP",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Ecuador",
+    "code": "EC",
+    "code3": "ECU",
+    "callingCode": "+593",
+    "currency": "USD",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Egypt",
+    "code": "EG",
+    "code3": "EGY",
+    "callingCode": "+20",
+    "currency": "EGP",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "El Salvador",
+    "code": "SV",
+    "code3": "SLV",
+    "callingCode": "+503",
+    "currency": "USD",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Equatorial Guinea",
+    "code": "GQ",
+    "code3": "GNQ",
+    "callingCode": "+240",
+    "currency": "XAF",
+    "languages": [
+      "Spanish",
+      "French"
+    ]
+  },
+  {
+    "name": "Eritrea",
+    "code": "ER",
+    "code3": "ERI",
+    "callingCode": "+291",
+    "currency": "ERN",
+    "languages": [
+      "Tigrinya",
+      "Arabic",
+      "English"
+    ]
+  },
+  {
+    "name": "Estonia",
+    "code": "EE",
+    "code3": "EST",
+    "callingCode": "+372",
+    "currency": "EUR",
+    "languages": [
+      "Estonian"
+    ]
+  },
+  {
+    "name": "Eswatini",
+    "code": "SZ",
+    "code3": "SWZ",
+    "callingCode": "+268",
+    "currency": "SZL",
+    "languages": [
+      "English",
+      "Swati"
+    ]
+  },
+  {
+    "name": "Ethiopia",
+    "code": "ET",
+    "code3": "ETH",
+    "callingCode": "+251",
+    "currency": "ETB",
+    "languages": [
+      "Amharic"
+    ]
+  },
+  {
+    "name": "Falkland Islands (Malvinas)",
+    "code": "FK",
+    "code3": "FLK",
+    "callingCode": "+500",
+    "currency": "FKP",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Faroe Islands",
+    "code": "FO",
+    "code3": "FRO",
+    "callingCode": "+298",
+    "currency": "DKK",
+    "languages": [
+      "Faroese"
+    ]
+  },
+  {
+    "name": "Fiji",
+    "code": "FJ",
+    "code3": "FJI",
+    "callingCode": "+679",
+    "currency": "FJD",
+    "languages": [
+      "English",
+      "Fijian",
+      "Hindi",
+      "Urdu"
+    ]
+  },
+  {
+    "name": "Finland",
+    "code": "FI",
+    "code3": "FIN",
+    "callingCode": "+358",
+    "currency": "EUR",
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ]
+  },
+  {
+    "name": "France",
+    "code": "FR",
+    "code3": "FRA",
+    "callingCode": "+33",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "French Guiana",
+    "code": "GF",
+    "code3": "GUF",
+    "callingCode": "+594",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "French Polynesia",
+    "code": "PF",
+    "code3": "PYF",
+    "callingCode": "+689",
+    "currency": "XPF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "French Southern Territories",
+    "code": "TF",
+    "code3": "ATF",
+    "callingCode": "+262",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Gabon",
+    "code": "GA",
+    "code3": "GAB",
+    "callingCode": "+241",
+    "currency": "XAF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Gambia",
+    "code": "GM",
+    "code3": "GMB",
+    "callingCode": "+220",
+    "currency": "GMD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Georgia",
+    "code": "GE",
+    "code3": "GEO",
+    "callingCode": "+995",
+    "currency": "GEL",
+    "languages": [
+      "Georgian"
+    ]
+  },
+  {
+    "name": "Germany",
+    "code": "DE",
+    "code3": "DEU",
+    "callingCode": "+49",
+    "currency": "EUR",
+    "languages": [
+      "German"
+    ]
+  },
+  {
+    "name": "Ghana",
+    "code": "GH",
+    "code3": "GHA",
+    "callingCode": "+233",
+    "currency": "GHS",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Gibraltar",
+    "code": "GI",
+    "code3": "GIB",
+    "callingCode": "+350",
+    "currency": "GIP",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Greece",
+    "code": "GR",
+    "code3": "GRC",
+    "callingCode": "+30",
+    "currency": "EUR",
+    "languages": [
+      "Greek"
+    ]
+  },
+  {
+    "name": "Greenland",
+    "code": "GL",
+    "code3": "GRL",
+    "callingCode": "+299",
+    "currency": "DKK",
+    "languages": [
+      "Greenlandic"
+    ]
+  },
+  {
+    "name": "Grenada",
+    "code": "GD",
+    "code3": "GRD",
+    "callingCode": "+1473",
+    "currency": "XCD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Guadeloupe",
+    "code": "GP",
+    "code3": "GLP",
+    "callingCode": "+590",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Guam",
+    "code": "GU",
+    "code3": "GUM",
+    "callingCode": "+1671",
+    "currency": "USD",
+    "languages": [
+      "English",
+      "Chamorro",
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Guatemala",
+    "code": "GT",
+    "code3": "GTM",
+    "callingCode": "+502",
+    "currency": "GTQ",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Guernsey",
+    "code": "GG",
+    "code3": "GGY",
+    "callingCode": "+44",
+    "currency": "GBP",
+    "languages": [
+      "English",
+      "French"
+    ]
+  },
+  {
+    "name": "Guinea",
+    "code": "GN",
+    "code3": "GIN",
+    "callingCode": "+224",
+    "currency": "GNF",
+    "languages": [
+      "French",
+      "Peul"
+    ]
+  },
+  {
+    "name": "Guinea-Bissau",
+    "code": "GW",
+    "code3": "GNB",
+    "callingCode": "+245",
+    "currency": "XOF",
+    "languages": [
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Guyana",
+    "code": "GY",
+    "code3": "GUY",
+    "callingCode": "+592",
+    "currency": "GYD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Haiti",
+    "code": "HT",
+    "code3": "HTI",
+    "callingCode": "+509",
+    "currency": "HTG",
+    "languages": [
+      "French",
+      "Haitian"
+    ]
+  },
+  {
+    "name": "Heard Island and McDonald Islands",
+    "code": "HM",
+    "code3": "HMD",
+    "callingCode": "+61",
+    "currency": "AUD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Holy See (Vatican City State)",
+    "code": "VA",
+    "code3": "VAT",
+    "callingCode": "+379",
+    "currency": "EUR",
+    "languages": [
+      "Italian",
+      "Latin"
+    ]
+  },
+  {
+    "name": "Honduras",
+    "code": "HN",
+    "code3": "HND",
+    "callingCode": "+504",
+    "currency": "HNL",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Hong Kong",
+    "code": "HK",
+    "code3": "HKG",
+    "callingCode": "+852",
+    "currency": "HKD",
+    "languages": [
+      "Chinese",
+      "English"
+    ]
+  },
+  {
+    "name": "Hungary",
+    "code": "HU",
+    "code3": "HUN",
+    "callingCode": "+36",
+    "currency": "HUF",
+    "languages": [
+      "Hungarian"
+    ]
+  },
+  {
+    "name": "Iceland",
+    "code": "IS",
+    "code3": "ISL",
+    "callingCode": "+354",
+    "currency": "ISK",
+    "languages": [
+      "Icelandic"
+    ]
+  },
+  {
+    "name": "India",
+    "code": "IN",
+    "code3": "IND",
+    "callingCode": "+91",
+    "currency": "INR",
+    "languages": [
+      "Hindi",
+      "English"
+    ]
+  },
+  {
+    "name": "Indonesia",
+    "code": "ID",
+    "code3": "IDN",
+    "callingCode": "+62",
+    "currency": "IDR",
+    "languages": [
+      "Indonesian"
+    ]
+  },
+  {
+    "name": "Iran",
+    "code": "IR",
+    "code3": "IRN",
+    "callingCode": "+98",
+    "currency": "IRR",
+    "languages": [
+      "Persian"
+    ]
+  },
+  {
+    "name": "Iraq",
+    "code": "IQ",
+    "code3": "IRQ",
+    "callingCode": "+964",
+    "currency": "IQD",
+    "languages": [
+      "Arabic",
+      "Kurdish"
+    ]
+  },
+  {
+    "name": "Ireland",
+    "code": "IE",
+    "code3": "IRL",
+    "callingCode": "+353",
+    "currency": "EUR",
+    "languages": [
+      "Irish",
+      "English"
+    ]
+  },
+  {
+    "name": "Isle of Man",
+    "code": "IM",
+    "code3": "IMN",
+    "callingCode": "+44",
+    "currency": "GBP",
+    "languages": [
+      "English",
+      "Manx"
+    ]
+  },
+  {
+    "name": "Israel",
+    "code": "IL",
+    "code3": "ISR",
+    "callingCode": "+972",
+    "currency": "ILS",
+    "languages": [
+      "Hebrew",
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Italy",
+    "code": "IT",
+    "code3": "ITA",
+    "callingCode": "+39",
+    "currency": "EUR",
+    "languages": [
+      "Italian"
+    ]
+  },
+  {
+    "name": "Jamaica",
+    "code": "JM",
+    "code3": "JAM",
+    "callingCode": "+1876",
+    "currency": "JMD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Japan",
+    "code": "JP",
+    "code3": "JPN",
+    "callingCode": "+81",
+    "currency": "JPY",
+    "languages": [
+      "Japanese"
+    ]
+  },
+  {
+    "name": "Jersey",
+    "code": "JE",
+    "code3": "JEY",
+    "callingCode": "+44",
+    "currency": "GBP",
+    "languages": [
+      "English",
+      "French"
+    ]
+  },
+  {
+    "name": "Jordan",
+    "code": "JO",
+    "code3": "JOR",
+    "callingCode": "+962",
+    "currency": "JOD",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Kazakhstan",
+    "code": "KZ",
+    "code3": "KAZ",
+    "callingCode": "+7",
+    "currency": "KZT",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ]
+  },
+  {
+    "name": "Kenya",
+    "code": "KE",
+    "code3": "KEN",
+    "callingCode": "+254",
+    "currency": "KES",
+    "languages": [
+      "English",
+      "Swahili"
+    ]
+  },
+  {
+    "name": "Kiribati",
+    "code": "KI",
+    "code3": "KIR",
+    "callingCode": "+686",
+    "currency": "AUD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Kuwait",
+    "code": "KW",
+    "code3": "KWT",
+    "callingCode": "+965",
+    "currency": "KWD",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Kyrgyzstan",
+    "code": "KG",
+    "code3": "KGZ",
+    "callingCode": "+996",
+    "currency": "KGS",
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ]
+  },
+  {
+    "name": "Laos",
+    "code": "LA",
+    "code3": "LAO",
+    "callingCode": "+856",
+    "currency": "LAK",
+    "languages": [
+      "Laotian"
+    ]
+  },
+  {
+    "name": "Latvia",
+    "code": "LV",
+    "code3": "LVA",
+    "callingCode": "+371",
+    "currency": "EUR",
+    "languages": [
+      "Latvian"
+    ]
+  },
+  {
+    "name": "Lebanon",
+    "code": "LB",
+    "code3": "LBN",
+    "callingCode": "+961",
+    "currency": "LBP",
+    "languages": [
+      "Arabic",
+      "French"
+    ]
+  },
+  {
+    "name": "Lesotho",
+    "code": "LS",
+    "code3": "LSO",
+    "callingCode": "+266",
+    "currency": "LSL",
+    "languages": [
+      "English",
+      "Southern Sotho"
+    ]
+  },
+  {
+    "name": "Liberia",
+    "code": "LR",
+    "code3": "LBR",
+    "callingCode": "+231",
+    "currency": "LRD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Libya",
+    "code": "LY",
+    "code3": "LBY",
+    "callingCode": "+218",
+    "currency": "LYD",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Liechtenstein",
+    "code": "LI",
+    "code3": "LIE",
+    "callingCode": "+423",
+    "currency": "CHF",
+    "languages": [
+      "German"
+    ]
+  },
+  {
+    "name": "Lithuania",
+    "code": "LT",
+    "code3": "LTU",
+    "callingCode": "+370",
+    "currency": "EUR",
+    "languages": [
+      "Lithuanian"
+    ]
+  },
+  {
+    "name": "Luxembourg",
+    "code": "LU",
+    "code3": "LUX",
+    "callingCode": "+352",
+    "currency": "EUR",
+    "languages": [
+      "French",
+      "German",
+      "Luxembourgish"
+    ]
+  },
+  {
+    "name": "Macao",
+    "code": "MO",
+    "code3": "MAC",
+    "callingCode": "+853",
+    "currency": "MOP",
+    "languages": [
+      "Chinese",
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Madagascar",
+    "code": "MG",
+    "code3": "MDG",
+    "callingCode": "+261",
+    "currency": "MGA",
+    "languages": [
+      "French",
+      "Malagasy"
+    ]
+  },
+  {
+    "name": "Malawi",
+    "code": "MW",
+    "code3": "MWI",
+    "callingCode": "+265",
+    "currency": "MWK",
+    "languages": [
+      "English",
+      "Chichewa"
+    ]
+  },
+  {
+    "name": "Malaysia",
+    "code": "MY",
+    "code3": "MYS",
+    "callingCode": "+60",
+    "currency": "MYR",
+    "languages": [
+      "Malay"
+    ]
+  },
+  {
+    "name": "Maldives",
+    "code": "MV",
+    "code3": "MDV",
+    "callingCode": "+960",
+    "currency": "MVR",
+    "languages": [
+      "Divehi"
+    ]
+  },
+  {
+    "name": "Mali",
+    "code": "ML",
+    "code3": "MLI",
+    "callingCode": "+223",
+    "currency": "XOF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Malta",
+    "code": "MT",
+    "code3": "MLT",
+    "callingCode": "+356",
+    "currency": "EUR",
+    "languages": [
+      "Maltese",
+      "English"
+    ]
+  },
+  {
+    "name": "Marshall Islands",
+    "code": "MH",
+    "code3": "MHL",
+    "callingCode": "+692",
+    "currency": "USD",
+    "languages": [
+      "English",
+      "Marshallese"
+    ]
+  },
+  {
+    "name": "Martinique",
+    "code": "MQ",
+    "code3": "MTQ",
+    "callingCode": "+596",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Mauritania",
+    "code": "MR",
+    "code3": "MRT",
+    "callingCode": "+222",
+    "currency": "MRU",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Mauritius",
+    "code": "MU",
+    "code3": "MUS",
+    "callingCode": "+230",
+    "currency": "MUR",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Mayotte",
+    "code": "YT",
+    "code3": "MYT",
+    "callingCode": "+262",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Mexico",
+    "code": "MX",
+    "code3": "MEX",
+    "callingCode": "+52",
+    "currency": "MXN",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Micronesia, Federated States of",
+    "code": "FM",
+    "code3": "FSM",
+    "callingCode": "+691",
+    "currency": "USD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Moldova",
+    "code": "MD",
+    "code3": "MDA",
+    "callingCode": "+373",
+    "currency": "MDL",
+    "languages": [
+      "Romanian"
+    ]
+  },
+  {
+    "name": "Monaco",
+    "code": "MC",
+    "code3": "MCO",
+    "callingCode": "+377",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Mongolia",
+    "code": "MN",
+    "code3": "MNG",
+    "callingCode": "+976",
+    "currency": "MNT",
+    "languages": [
+      "Mongolian"
+    ]
+  },
+  {
+    "name": "Montenegro",
+    "code": "ME",
+    "code3": "MNE",
+    "callingCode": "+382",
+    "currency": "EUR",
+    "languages": [
+      "Serbian",
+      "Bosnian",
+      "Albanian",
+      "Croatian"
+    ]
+  },
+  {
+    "name": "Montserrat",
+    "code": "MS",
+    "code3": "MSR",
+    "callingCode": "+1664",
+    "currency": "XCD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Morocco",
+    "code": "MA",
+    "code3": "MAR",
+    "callingCode": "+212",
+    "currency": "MAD",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Mozambique",
+    "code": "MZ",
+    "code3": "MOZ",
+    "callingCode": "+258",
+    "currency": "MZN",
+    "languages": [
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Myanmar",
+    "code": "MM",
+    "code3": "MMR",
+    "callingCode": "+95",
+    "currency": "MMK",
+    "languages": [
+      "Burmese"
+    ]
+  },
+  {
+    "name": "Namibia",
+    "code": "NA",
+    "code3": "NAM",
+    "callingCode": "+264",
+    "currency": "NAD",
+    "languages": [
+      "English",
+      "Afrikaans"
+    ]
+  },
+  {
+    "name": "Nauru",
+    "code": "NR",
+    "code3": "NRU",
+    "callingCode": "+674",
+    "currency": "AUD",
+    "languages": [
+      "English",
+      "Nauruan"
+    ]
+  },
+  {
+    "name": "Nepal",
+    "code": "NP",
+    "code3": "NPL",
+    "callingCode": "+977",
+    "currency": "NPR",
+    "languages": [
+      "Nepali"
+    ]
+  },
+  {
+    "name": "Netherlands",
+    "code": "NL",
+    "code3": "NLD",
+    "callingCode": "+31",
+    "currency": "EUR",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "New Caledonia",
+    "code": "NC",
+    "code3": "NCL",
+    "callingCode": "+687",
+    "currency": "XPF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "New Zealand",
+    "code": "NZ",
+    "code3": "NZL",
+    "callingCode": "+64",
+    "currency": "NZD",
+    "languages": [
+      "English",
+      "Maori"
+    ]
+  },
+  {
+    "name": "Nicaragua",
+    "code": "NI",
+    "code3": "NIC",
+    "callingCode": "+505",
+    "currency": "NIO",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Niger",
+    "code": "NE",
+    "code3": "NER",
+    "callingCode": "+227",
+    "currency": "XOF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Nigeria",
+    "code": "NG",
+    "code3": "NGA",
+    "callingCode": "+234",
+    "currency": "NGN",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Niue",
+    "code": "NU",
+    "code3": "NIU",
+    "callingCode": "+683",
+    "currency": "NZD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Norfolk Island",
+    "code": "NF",
+    "code3": "NFK",
+    "callingCode": "+672",
+    "currency": "AUD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "North Korea",
+    "code": "KP",
+    "code3": "PRK",
+    "callingCode": "+850",
+    "currency": "KPW",
+    "languages": [
+      "Korean"
+    ]
+  },
+  {
+    "name": "North Macedonia",
+    "code": "MK",
+    "code3": "MKD",
+    "callingCode": "+389",
+    "currency": "MKD",
+    "languages": [
+      "Macedonian"
+    ]
+  },
+  {
+    "name": "Northern Mariana Islands",
+    "code": "MP",
+    "code3": "MNP",
+    "callingCode": "+1670",
+    "currency": "USD",
+    "languages": [
+      "English",
+      "Chamorro"
+    ]
+  },
+  {
+    "name": "Norway",
+    "code": "NO",
+    "code3": "NOR",
+    "callingCode": "+47",
+    "currency": "NOK",
+    "languages": [
+      "Norwegian",
+      "Norwegian Bokmål",
+      "Norwegian Nynorsk"
+    ]
+  },
+  {
+    "name": "Oman",
+    "code": "OM",
+    "code3": "OMN",
+    "callingCode": "+968",
+    "currency": "OMR",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Pakistan",
+    "code": "PK",
+    "code3": "PAK",
+    "callingCode": "+92",
+    "currency": "PKR",
+    "languages": [
+      "English",
+      "Urdu"
+    ]
+  },
+  {
+    "name": "Palau",
+    "code": "PW",
+    "code3": "PLW",
+    "callingCode": "+680",
+    "currency": "USD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Palestine, State of",
+    "code": "PS",
+    "code3": "PSE",
+    "callingCode": "+970",
+    "currency": "ILS",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Panama",
+    "code": "PA",
+    "code3": "PAN",
+    "callingCode": "+507",
+    "currency": "PAB",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Papua New Guinea",
+    "code": "PG",
+    "code3": "PNG",
+    "callingCode": "+675",
+    "currency": "PGK",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Paraguay",
+    "code": "PY",
+    "code3": "PRY",
+    "callingCode": "+595",
+    "currency": "PYG",
+    "languages": [
+      "Spanish",
+      "Guarani"
+    ]
+  },
+  {
+    "name": "Peru",
+    "code": "PE",
+    "code3": "PER",
+    "callingCode": "+51",
+    "currency": "PEN",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Philippines",
+    "code": "PH",
+    "code3": "PHL",
+    "callingCode": "+63",
+    "currency": "PHP",
+    "languages": [
+      "English",
+      "Tagalog / Filipino"
+    ]
+  },
+  {
+    "name": "Pitcairn",
+    "code": "PN",
+    "code3": "PCN",
+    "callingCode": "+64",
+    "currency": "NZD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Poland",
+    "code": "PL",
+    "code3": "POL",
+    "callingCode": "+48",
+    "currency": "PLN",
+    "languages": [
+      "Polish"
+    ]
+  },
+  {
+    "name": "Portugal",
+    "code": "PT",
+    "code3": "PRT",
+    "callingCode": "+351",
+    "currency": "EUR",
+    "languages": [
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Puerto Rico",
+    "code": "PR",
+    "code3": "PRI",
+    "callingCode": "+1787",
+    "currency": "USD",
+    "languages": [
+      "Spanish",
+      "English"
+    ]
+  },
+  {
+    "name": "Qatar",
+    "code": "QA",
+    "code3": "QAT",
+    "callingCode": "+974",
+    "currency": "QAR",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Romania",
+    "code": "RO",
+    "code3": "ROU",
+    "callingCode": "+40",
+    "currency": "RON",
+    "languages": [
+      "Romanian"
+    ]
+  },
+  {
+    "name": "Russian Federation",
+    "code": "RU",
+    "code3": "RUS",
+    "callingCode": "+7",
+    "currency": "RUB",
+    "languages": [
+      "Russian"
+    ]
+  },
+  {
+    "name": "Rwanda",
+    "code": "RW",
+    "code3": "RWA",
+    "callingCode": "+250",
+    "currency": "RWF",
+    "languages": [
+      "Rwandi",
+      "English",
+      "French"
+    ]
+  },
+  {
+    "name": "Réunion",
+    "code": "RE",
+    "code3": "REU",
+    "callingCode": "+262",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Saint Barthélemy",
+    "code": "BL",
+    "code3": "BLM",
+    "callingCode": "+590",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "code": "SH",
+    "code3": "SHN",
+    "callingCode": "+290",
+    "currency": "SHP",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "code": "KN",
+    "code3": "KNA",
+    "callingCode": "+1869",
+    "currency": "XCD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Saint Lucia",
+    "code": "LC",
+    "code3": "LCA",
+    "callingCode": "+1758",
+    "currency": "XCD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Saint Martin (French part)",
+    "code": "MF",
+    "code3": "MAF",
+    "callingCode": "+590",
+    "currency": "EUR",
+    "languages": [
+      "English",
+      "French",
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Saint Pierre and Miquelon",
+    "code": "PM",
+    "code3": "SPM",
+    "callingCode": "+508",
+    "currency": "EUR",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "code": "VC",
+    "code3": "VCT",
+    "callingCode": "+1784",
+    "currency": "XCD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Samoa",
+    "code": "WS",
+    "code3": "WSM",
+    "callingCode": "+685",
+    "currency": "WST",
+    "languages": [
+      "Samoan",
+      "English"
+    ]
+  },
+  {
+    "name": "San Marino",
+    "code": "SM",
+    "code3": "SMR",
+    "callingCode": "+378",
+    "currency": "EUR",
+    "languages": [
+      "Italian"
+    ]
+  },
+  {
+    "name": "Sao Tome and Principe",
+    "code": "ST",
+    "code3": "STP",
+    "callingCode": "+239",
+    "currency": "STN",
+    "languages": [
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Saudi Arabia",
+    "code": "SA",
+    "code3": "SAU",
+    "callingCode": "+966",
+    "currency": "SAR",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Senegal",
+    "code": "SN",
+    "code3": "SEN",
+    "callingCode": "+221",
+    "currency": "XOF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Serbia",
+    "code": "RS",
+    "code3": "SRB",
+    "callingCode": "+381",
+    "currency": "RSD",
+    "languages": [
+      "Serbian"
+    ]
+  },
+  {
+    "name": "Seychelles",
+    "code": "SC",
+    "code3": "SYC",
+    "callingCode": "+248",
+    "currency": "SCR",
+    "languages": [
+      "French",
+      "English"
+    ]
+  },
+  {
+    "name": "Sierra Leone",
+    "code": "SL",
+    "code3": "SLE",
+    "callingCode": "+232",
+    "currency": "SLE",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Singapore",
+    "code": "SG",
+    "code3": "SGP",
+    "callingCode": "+65",
+    "currency": "SGD",
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ]
+  },
+  {
+    "name": "Sint Maarten (Dutch part)",
+    "code": "SX",
+    "code3": "SXM",
+    "callingCode": "+1721",
+    "currency": "XCG",
+    "languages": [
+      "Dutch",
+      "English"
+    ]
+  },
+  {
+    "name": "Slovakia",
+    "code": "SK",
+    "code3": "SVK",
+    "callingCode": "+421",
+    "currency": "EUR",
+    "languages": [
+      "Slovak"
+    ]
+  },
+  {
+    "name": "Slovenia",
+    "code": "SI",
+    "code3": "SVN",
+    "callingCode": "+386",
+    "currency": "EUR",
+    "languages": [
+      "Slovenian"
+    ]
+  },
+  {
+    "name": "Solomon Islands",
+    "code": "SB",
+    "code3": "SLB",
+    "callingCode": "+677",
+    "currency": "SBD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Somalia",
+    "code": "SO",
+    "code3": "SOM",
+    "callingCode": "+252",
+    "currency": "SOS",
+    "languages": [
+      "Somalia",
+      "Arabic"
+    ]
+  },
+  {
+    "name": "South Africa",
+    "code": "ZA",
+    "code3": "ZAF",
+    "callingCode": "+27",
+    "currency": "ZAR",
+    "languages": [
+      "Afrikaans",
+      "English",
+      "South Ndebele",
+      "Southern Sotho",
+      "Swati",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ]
+  },
+  {
+    "name": "South Georgia and the South Sandwich Islands",
+    "code": "GS",
+    "code3": "SGS",
+    "callingCode": "+500",
+    "currency": "GBP",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "South Korea",
+    "code": "KR",
+    "code3": "KOR",
+    "callingCode": "+82",
+    "currency": "KRW",
+    "languages": [
+      "Korean"
+    ]
+  },
+  {
+    "name": "South Sudan",
+    "code": "SS",
+    "code3": "SSD",
+    "callingCode": "+211",
+    "currency": "SSP",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Spain",
+    "code": "ES",
+    "code3": "ESP",
+    "callingCode": "+34",
+    "currency": "EUR",
+    "languages": [
+      "Spanish",
+      "Basque",
+      "Catalan",
+      "Galician",
+      "Occitan"
+    ]
+  },
+  {
+    "name": "Sri Lanka",
+    "code": "LK",
+    "code3": "LKA",
+    "callingCode": "+94",
+    "currency": "LKR",
+    "languages": [
+      "Sinhalese",
+      "Tamil"
+    ]
+  },
+  {
+    "name": "Sudan",
+    "code": "SD",
+    "code3": "SDN",
+    "callingCode": "+249",
+    "currency": "SDG",
+    "languages": [
+      "Arabic",
+      "English"
+    ]
+  },
+  {
+    "name": "Suriname",
+    "code": "SR",
+    "code3": "SUR",
+    "callingCode": "+597",
+    "currency": "SRD",
+    "languages": [
+      "Dutch"
+    ]
+  },
+  {
+    "name": "Svalbard and Jan Mayen",
+    "code": "SJ",
+    "code3": "SJM",
+    "callingCode": "+4779",
+    "currency": "NOK",
+    "languages": [
+      "Norwegian"
+    ]
+  },
+  {
+    "name": "Sweden",
+    "code": "SE",
+    "code3": "SWE",
+    "callingCode": "+46",
+    "currency": "SEK",
+    "languages": [
+      "Swedish"
+    ]
+  },
+  {
+    "name": "Switzerland",
+    "code": "CH",
+    "code3": "CHE",
+    "callingCode": "+41",
+    "currency": "CHF",
+    "languages": [
+      "German",
+      "French",
+      "Italian"
+    ]
+  },
+  {
+    "name": "Syria",
+    "code": "SY",
+    "code3": "SYR",
+    "callingCode": "+963",
+    "currency": "SYP",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Taiwan",
+    "code": "TW",
+    "code3": "TWN",
+    "callingCode": "+886",
+    "currency": "TWD",
+    "languages": [
+      "Chinese"
+    ]
+  },
+  {
+    "name": "Tajikistan",
+    "code": "TJ",
+    "code3": "TJK",
+    "callingCode": "+992",
+    "currency": "TJS",
+    "languages": [
+      "Tajik",
+      "Russian"
+    ]
+  },
+  {
+    "name": "Tanzania",
+    "code": "TZ",
+    "code3": "TZA",
+    "callingCode": "+255",
+    "currency": "TZS",
+    "languages": [
+      "Swahili",
+      "English"
+    ]
+  },
+  {
+    "name": "Thailand",
+    "code": "TH",
+    "code3": "THA",
+    "callingCode": "+66",
+    "currency": "THB",
+    "languages": [
+      "Thai"
+    ]
+  },
+  {
+    "name": "Timor-Leste",
+    "code": "TL",
+    "code3": "TLS",
+    "callingCode": "+670",
+    "currency": "USD",
+    "languages": [
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Togo",
+    "code": "TG",
+    "code3": "TGO",
+    "callingCode": "+228",
+    "currency": "XOF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Tokelau",
+    "code": "TK",
+    "code3": "TKL",
+    "callingCode": "+690",
+    "currency": "NZD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Tonga",
+    "code": "TO",
+    "code3": "TON",
+    "callingCode": "+676",
+    "currency": "TOP",
+    "languages": [
+      "English",
+      "Tonga"
+    ]
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "code": "TT",
+    "code3": "TTO",
+    "callingCode": "+1868",
+    "currency": "TTD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Tunisia",
+    "code": "TN",
+    "code3": "TUN",
+    "callingCode": "+216",
+    "currency": "TND",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Turkmenistan",
+    "code": "TM",
+    "code3": "TKM",
+    "callingCode": "+993",
+    "currency": "TMT",
+    "languages": [
+      "Turkmen",
+      "Russian"
+    ]
+  },
+  {
+    "name": "Turks and Caicos Islands",
+    "code": "TC",
+    "code3": "TCA",
+    "callingCode": "+1649",
+    "currency": "USD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Tuvalu",
+    "code": "TV",
+    "code3": "TUV",
+    "callingCode": "+688",
+    "currency": "AUD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Türkiye",
+    "code": "TR",
+    "code3": "TUR",
+    "callingCode": "+90",
+    "currency": "TRY",
+    "languages": [
+      "Turkish"
+    ]
+  },
+  {
+    "name": "Uganda",
+    "code": "UG",
+    "code3": "UGA",
+    "callingCode": "+256",
+    "currency": "UGX",
+    "languages": [
+      "English",
+      "Swahili"
+    ]
+  },
+  {
+    "name": "Ukraine",
+    "code": "UA",
+    "code3": "UKR",
+    "callingCode": "+380",
+    "currency": "UAH",
+    "languages": [
+      "Ukrainian"
+    ]
+  },
+  {
+    "name": "United Arab Emirates",
+    "code": "AE",
+    "code3": "ARE",
+    "callingCode": "+971",
+    "currency": "AED",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "United Kingdom",
+    "code": "GB",
+    "code3": "GBR",
+    "callingCode": "+44",
+    "currency": "GBP",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "United States",
+    "code": "US",
+    "code3": "USA",
+    "callingCode": "+1",
+    "currency": "USD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "United States Minor Outlying Islands",
+    "code": "UM",
+    "code3": "UMI",
+    "callingCode": "+1",
+    "currency": "USD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Uruguay",
+    "code": "UY",
+    "code3": "URY",
+    "callingCode": "+598",
+    "currency": "UYU",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Uzbekistan",
+    "code": "UZ",
+    "code3": "UZB",
+    "callingCode": "+998",
+    "currency": "UZS",
+    "languages": [
+      "Uzbek",
+      "Russian"
+    ]
+  },
+  {
+    "name": "Vanuatu",
+    "code": "VU",
+    "code3": "VUT",
+    "callingCode": "+678",
+    "currency": "VUV",
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ]
+  },
+  {
+    "name": "Venezuela",
+    "code": "VE",
+    "code3": "VEN",
+    "callingCode": "+58",
+    "currency": "VES",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Vietnam",
+    "code": "VN",
+    "code3": "VNM",
+    "callingCode": "+84",
+    "currency": "VND",
+    "languages": [
+      "Vietnamese"
+    ]
+  },
+  {
+    "name": "Virgin Islands, British",
+    "code": "VG",
+    "code3": "VGB",
+    "callingCode": "+1284",
+    "currency": "USD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Virgin Islands, U.S.",
+    "code": "VI",
+    "code3": "VIR",
+    "callingCode": "+1340",
+    "currency": "USD",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Wallis and Futuna",
+    "code": "WF",
+    "code3": "WLF",
+    "callingCode": "+681",
+    "currency": "XPF",
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "name": "Western Sahara",
+    "code": "EH",
+    "code3": "ESH",
+    "callingCode": "+212",
+    "currency": "MAD",
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Yemen",
+    "code": "YE",
+    "code3": "YEM",
+    "callingCode": "+967",
+    "currency": "YER",
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Zambia",
+    "code": "ZM",
+    "code3": "ZMB",
+    "callingCode": "+260",
+    "currency": "ZMW",
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "name": "Zimbabwe",
+    "code": "ZW",
+    "code3": "ZWE",
+    "callingCode": "+263",
+    "currency": "ZWG",
+    "languages": [
+      "English",
+      "Shona",
+      "North Ndebele"
+    ]
+  },
+  {
+    "name": "Åland Islands",
+    "code": "AX",
+    "code3": "ALA",
+    "callingCode": "+358",
+    "currency": "EUR",
+    "languages": [
+      "Swedish"
+    ]
+  }
+]

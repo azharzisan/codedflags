@@ -1,0 +1,37 @@
+{
+  "name": "codedflags",
+  "version": "0.1.0",
+  "description": "Offline country lookups and configurable country lists",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "DATA-SOURCES.txt",
+    "notices"
+  ],
+  "scripts": {
+    "generate": "node scripts/generate-data.ts --write",
+    "validate": "node scripts/generate-data.ts",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.tools.json",
+    "build": "tsc",
+    "test": "npm run validate && npm run build && npm run typecheck && node --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "world-countries": "5.1.0"
+  }
+}
