@@ -1,40 +1,146 @@
 # CodedFlags
 
-An offline ESM library for looking up countries and territories by two-letter code. The bundled snapshot covers 249 entries. See [data sources and limitations](DATA-SOURCES.txt) for coverage and attribution.
+Simple country data for JavaScript and TypeScript applications.
 
-## Install locally
+Find a country by its two-letter code, access its basic details, or create a country list for a dropdown. CodedFlags is designed for React and other JavaScript projects and uses bundled data, so lookups don't require an API request.
 
-Use Node.js 24 or later. Run `npm ci`, `npm run build`, then `npm pack` in this repository. In a consumer project run `npm install /path/to/codedflags-0.1.0.tgz`. The package includes TypeScript declarations and has zero runtime dependencies.
+> **Project status:** This README describes the planned MVP API. Confirm the package name and verify the examples against the implementation before publishing. The installation command below assumes the package is published as `codedflags`.
 
-## Use
+## Installation
+
+```bash
+npm install codedflags
+```
+
+## Quick start
 
 ```js
 import { country } from "codedflags";
 
-country.find("ie")?.callingCode; // "+353"
-country.list().reject(["US", "CA"]);
-export const selectable = country.configure({ reject: ["IE"] });
+const ireland = country.find("IE");
+
+if (ireland) {
+  console.log(ireland.name);        // "Ireland"
+  console.log(ireland.code);        // "IE"
+  console.log(ireland.code3);       // "IRL"
+  console.log(ireland.callingCode); // "+353"
+  console.log(ireland.currency);    // "EUR"
+  console.log(ireland.languages);   // Array of language names
+}
 ```
 
-Lookups trim whitespace and ignore case. Unknown codes and invalid inputs return `null`. Configured exclusions apply to lists. `selectable.find("IE")` still returns Ireland. Further configuration adds exclusions to a new instance. Each list and lookup returns fresh records. `reject` takes an array and returns a filtered array. Unrecognized entries have no effect.
+## Country details
 
-### React dropdown
+A country record contains:
+
+| Property | Type | Description |
+| --- | --- | --- |
+| `name` | `string` | Country or territory name. |
+| `code` | `string` | Two-letter country code, such as `IE`. |
+| `code3` | `string` | Three-letter country code, such as `IRL`. |
+| `callingCode` | `string \| null` | International calling code, such as `+353`, when available. |
+| `currency` | `string \| null` | Currency code, such as `EUR`, when available. |
+| `languages` | `string[] \| null` | Language names when available. |
+
+A `null` field means data isn't available in the dataset; it doesn't necessarily mean no such value exists.
+
+## API
+
+### `country.find(code)`
+
+Find a country using its two-letter code. The planned lookup is case-insensitive and returns `null` if there is no match.
+
+```js
+const bangladesh = country.find("BD");
+const sameCountry = country.find("bd");
+const unknown = country.find("XX"); // null
+
+if (bangladesh) {
+  console.log(bangladesh.name);
+}
+```
+
+### `country.list()`
+
+Get the list of countries and territories. Use it to build a dropdown or work with country data in your application.
+
+```js
+const countries = country.list();
+const names = countries.map((item) => item.name);
+```
+
+### `country.list().reject(codes)`
+
+Exclude countries from a particular list using their two-letter codes:
+
+```js
+const availableCountries = country.list().reject(["IE", "US"]);
+```
+
+This applies to the returned list. A separate call to `country.list()` uses its own list.
+
+### `country.configure(options)`
+
+Create a configured instance that you can share between files in your application:
+
+```js
+// countries.js
+import { country } from "codedflags";
+
+export const countries = country.configure({
+  reject: ["IE", "US"],
+});
+```
+
+```js
+// another-file.js
+import { countries } from "./countries.js";
+
+const availableCountries = countries.list();
+```
+
+This configuration belongs to the exported instance. The effect of configured exclusions on `find()` is still to be decided; check the final release documentation before relying on that behavior.
+
+## React example
 
 ```jsx
 import { country } from "codedflags";
 
+const countries = country.list().reject(["IE", "US"]);
+
 export function CountrySelect() {
-  return <select aria-label="Country">{country.list().map(({ code, name }) =>
-    <option key={code} value={code}>{name}</option>
-  )}</select>;
+  return (
+    <label>
+      Country
+      <select name="country" defaultValue="">
+        <option value="" disabled>
+          Select a country
+        </option>
+        {countries.map((item) => (
+          <option key={item.code} value={item.code}>
+            {item.name}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
 }
 ```
 
-## Develop
+## Data and limitations
 
-- `npm run generate` regenerates `src/data/countries.json` from pinned local inputs. Review the diff and reported discrepancies.
-- `npm run validate` checks the schema, source identifiers, missing values and generated file.
-- `npm run build` emits JavaScript, bundled JSON and declarations in `dist/`.
-- `npm test` validates data, checks types, builds and runs the Node test suite.
+The current starter dataset includes country and territory entries based on ISO 3166-1 codes. Its names and codes come from the [iso-codes project](https://salsa.debian.org/iso-codes-team/iso-codes); calling codes, currencies and languages are derived from [Annexare Countries](https://github.com/annexare/Countries). See `DATA-SOURCES.txt` for attribution and licence notices.
 
-Each record has `name`, `code`, `code3`, `callingCode`, `currency` and `languages`. Unknown details use `null`. Calling prefixes and currencies each represent one snapshot selection.
+- Calling codes may be shared by multiple countries or territories. They aren't unique country identifiers.
+- When the source lists multiple calling codes or currencies, the current dataset stores only the first. It may not cover every valid option.
+- Language lists depend on the source's coverage and aren't a complete list of every language spoken in a country.
+- Some fields may be `null`. The dataset needs review and updates over time.
+- Flag images and SVGs are not included in the MVP.
+
+## Contributing
+
+Data corrections and improvements are welcome. When suggesting a data change, include a reliable source and describe the affected country codes. Before submitting implementation changes, run the checks documented by the project once its build and test scripts have been established.
+
+## Licence
+
+The project licence has not yet been selected. Third-party dataset licences and notices are documented separately in `DATA-SOURCES.txt` and must be retained as required when redistributing data.
