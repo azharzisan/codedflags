@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/azharzisan/codedflags.git"
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "author": "Azhar Zisan",
   "type": "module",
   "exports": {
@@ -25,7 +25,6 @@
   },
   "files": [
     "dist",
-    "DATA-SOURCES.txt",
     "notices"
   ],
   "scripts": {
