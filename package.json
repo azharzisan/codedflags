@@ -2,17 +2,26 @@
   "name": "codedflags",
   "version": "1.0.0",
   "description": "Offline country lookups and configurable country lists",
-  "type": "module",
-  "private": true,
-  "license": "UNLICENSED",
-  "engines": {
-    "node": ">=24"
+  "homepage": "https://github.com/azharzisan/codedflags#readme",
+  "bugs": {
+    "url": "https://github.com/azharzisan/codedflags/issues"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/azharzisan/codedflags.git"
+  },
+  "license": "UNLICENSED",
+  "author": "Azhar Zisan",
+  "type": "module",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     }
+  },
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
   },
   "files": [
     "dist",
@@ -33,5 +42,8 @@
     "typescript": "5.9.3",
     "vite": "7.3.8",
     "world-countries": "5.1.0"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
