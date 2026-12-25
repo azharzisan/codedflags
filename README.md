@@ -1,8 +1,8 @@
 # CodedFlags
 
-Simple country data for JavaScript and TypeScript applications.
+Simple country data for JavaScript, TypeScript and React applications.
 
-Find a country by its two-letter code, access its basic details, or create a country list for a dropdown. CodedFlags is designed for React and other JavaScript projects and uses bundled data, so lookups don't require an API request.
+Find a country by its two-letter code, access its basic details or create a country list for a dropdown. CodedFlags is designed for React and other JavaScript projects and uses bundled data, so lookups don't require an API request.
 
 ## Installation
 
@@ -135,10 +135,14 @@ The current starter dataset includes country and territory entries based on ISO 
 - Some fields may be `null`. The dataset needs review and updates over time.
 - Flag images and SVGs are not included in the MVP.
 
+## The Project
+
+This project CodedFlags is my personal project to simplify country data finding and there may be issues and bugs. The library is safe to use so don't worry and feel free to try it and if you find any issue, let me now through my email.
+
 ## Contributing
 
 Data corrections and improvements are welcome. When suggesting a data change, include a reliable source and describe the affected country codes. Before submitting implementation changes, run the checks documented by the project once its build and test scripts have been established.
 
 ## Licence
 
-The project licence has not yet been selected. Third-party dataset licences and notices are documented separately in `DATA-SOURCES.txt` and must be retained as required when redistributing data.
+The project is on MIT licence. Third-party dataset licences and notices are documented separately in `DATA-SOURCES.txt` and `notices` folder and must be retained as required when redistributing data.
