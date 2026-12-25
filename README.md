@@ -1,6 +1,20 @@
-# CodedFlags
+<img width="100%" height="100%" src="public/headtext.png"/>
 
-Simple country data for JavaScript, TypeScript and React applications.
+<h3 align="center">
+  A JavaScript library for country data, flags, calling codes, languages, and more.
+</h3><p align="center">
+  <a href="https://www.npmjs.com/package/codedflags"><img src="https://img.shields.io/npm/v/codedflags?logo=npm&label=npm" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/codedflags"><img src="https://img.shields.io/npm/dm/codedflags" alt="Monthly downloads" /></a>
+  <a href="https://github.com/azharzisan/codedflags"><img src="https://img.shields.io/github/license/azharzisan/codedflags" alt="License" /></a>
+  <a href="https://github.com/azharzisan/codedflags/stargazers"><img src="https://img.shields.io/github/stars/azharzisan/codedflags?logo=github&label=stars" alt="GitHub stars" /></a>
+</p><p align="center">
+  <a href="https://github.com/azharzisan/codedflags#installation">Install</a> ·
+  <a href="https://github.com/azharzisan/codedflags#quick-start">Quick Start</a> ·
+  <a href="https://www.npmjs.com/package/codedflags">NPM Package</a> ·
+  <a href="https://github.com/azharzisan/codedflags/blob/main/LICENSE">License</a>
+</p>
+
+## Purpose
 
 Find a country by its two-letter code, access its basic details or create a country list for a dropdown. CodedFlags is designed for React and other JavaScript projects and uses bundled data, so lookups don't require an API request.
 
@@ -10,7 +24,7 @@ Find a country by its two-letter code, access its basic details or create a coun
 npm install codedflags
 ```
 
-## Quick start
+## Quick Start
 
 ```js
 import { country } from "codedflags";
@@ -27,7 +41,7 @@ if (ireland) {
 }
 ```
 
-## Country details
+## Country Details
 
 A country record contains:
 
@@ -106,7 +120,7 @@ Codes are trimmed and matched case-insensitively. Duplicate and unknown codes ha
 
 Chained configurations inherit omitted or undefined options. New exclusions accumulate. Supplying another allowlist, priority list, sort field or direction replaces that setting for the new instance. Arrays are copied at configuration time. Invalid values for the four new options throw a `TypeError` naming the option. Direct lookups always use the full dataset.
 
-## React example
+## React Examples
 
 ```jsx
 import { country } from "codedflags";
@@ -132,7 +146,7 @@ export function CountrySelect() {
 }
 ```
 
-## Data and limitations
+## Data and Limitations
 
 The current starter dataset includes country and territory entries based on ISO 3166-1 codes. Its names and codes come from the [iso-codes project](https://salsa.debian.org/iso-codes-team/iso-codes); calling codes, currencies and languages are derived from [Annexare Countries](https://github.com/annexare/Countries). See `DATA-SOURCES.txt` for attribution and licence notices.
 
