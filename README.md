@@ -79,25 +79,32 @@ This applies to the returned list. A separate call to `country.list()` uses its 
 
 ### `country.configure(options)`
 
-Create a configured instance that you can share between files in your application:
+Create a reusable instance for a dropdown or shipping form.
 
 ```js
-// countries.js
-import { country } from "codedflags";
-
-export const countries = country.configure({
-  reject: ["IE", "US"],
+export const shipping = country.configure({
+  only: ["IE", "GB", "FR", "DE", "US"],
+  reject: ["US"],
+  sortBy: "name",
+  sortOrder: "desc",
+  prioritize: ["US", "GB", "IE"],
 });
+
+shipping.list().map(row => row.code); // ["GB", "IE", "DE", "FR"]
+shipping.find("US")?.name;            // "United States"
 ```
 
-```js
-// another-file.js
-import { countries } from "./countries.js";
+| Option | Effect on the list |
+| --- | --- |
+| `only` | Allow the supplied two-letter codes. Omit for all countries. An empty array allows none. |
+| `reject` | Exclude the supplied codes, including any also listed in `only` or `prioritize`. |
+| `sortBy` | Sort by `name`, `code`, `code3`, `callingCode`, or `currency`. Calling codes sort numerically and text uses English collation. |
+| `sortOrder` | Use `"asc"` (default when sorting) or `"desc"`. Providing only a direction sorts by name. With both sort options omitted, dataset order is preserved. |
+| `prioritize` | After filtering and sorting, pin eligible countries in the supplied order. An empty array pins none. |
 
-const availableCountries = countries.list();
-```
+Codes are trimmed and matched case-insensitively. Duplicate and unknown codes have no effect. Equal sort values retain dataset order and missing values come last in either direction. Each list supports array operations and `.reject(codes)`.
 
-This configuration belongs to the exported instance. The effect of configured exclusions on `find()` is still to be decided; check the final release documentation before relying on that behavior.
+Chained configurations inherit omitted or undefined options. New exclusions accumulate. Supplying another allowlist, priority list, sort field or direction replaces that setting for the new instance. Arrays are copied at configuration time. Invalid values for the four new options throw a `TypeError` naming the option. Direct lookups always use the full dataset.
 
 ## React example
 
