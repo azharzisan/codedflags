@@ -22,7 +22,7 @@ test("packed library supports Node, TypeScript and a React/Vite production build
         react: "19.3.1", "react-dom": "19.3.1" }
     }));
     run([npm, "install", "--offline", "--ignore-scripts", "--no-audit"]);
-    const probe = 'import { country } from "codedflags"; if (country.find("ie")?.code3 !== "IRL") throw Error("lookup failed");';
+    const probe = 'import { country } from "codedflags"; const rows = country.configure({ only: ["IE", "GB"], sortBy: "code3", prioritize: ["IE"] }).list(); if (rows[0]?.code !== "IE" || rows.length !== 2) throw Error("configuration failed");';
     writeFileSync(join(dir, "probe.ts"), probe);
     run(["probe.ts"]);
     run([resolve("node_modules/typescript/bin/tsc"), "--strict", "--noEmit", "--module", "NodeNext", "probe.ts"]);
@@ -34,7 +34,7 @@ createRoot(document.querySelector("#root")).render(<select>{country.list().map(r
   <option key={row.code}>{row.name}</option>)}</select>);`);
     run([resolve("node_modules/vite/bin/vite.js"), "build"]);
     assert.ok(existsSync(join(dir, "dist/index.html")));
-    assert.ok(existsSync(join(dir, "node_modules/codedflags/DATA-SOURCES.txt")));
+    assert.ok(existsSync(join(dir, "node_modules/codedflags/notices/DATA-SOURCES.txt")));
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
